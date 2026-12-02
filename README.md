@@ -2,7 +2,9 @@
 
 An original arcade game — steer a paper-lantern boat down a glowing night river, gather fireflies, dodge rocks, whirlpools and mines. Near misses pay. Eight named tides, from Firefly Bend to The Last Light. Reach 5,000 points and become Tide Master; lose all 3 lanterns and the river goes dark.
 
-![make.fun best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg) ![rank](https://make.fun/badge/best-arcade-game-20261201-2000/maungzy86/glowtide-lantern-run/rank.svg) ![reward](https://make.fun/badge/best-arcade-game-20261201-2000/maungzy86/glowtide-lantern-run/reward.svg)
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/zynthlabsio/best-arcade-game-20261201-2000-entry-codex/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/zynthlabsio/best-arcade-game-20261201-2000-entry-codex/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
 
 [make.fun — best-arcade-game-20261201-2000](https://make.fun/bounty/best-arcade-game-20261201-2000)
 
